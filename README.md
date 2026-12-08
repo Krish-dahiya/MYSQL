@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 🔎 DATA DIGGER
 
 ### 🛒 E-Commerce Database Management System
@@ -341,10 +341,9 @@ Student \| Aspiring Data Scientist
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
 ### ⭐ If you found this project useful, consider giving it a star!
 
 **Thanks for visiting Data Digger!** 💙
 
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=100&section=footer" width="100%" alt="Decorative footer" />`{=html}
+`{=html}
 :::
