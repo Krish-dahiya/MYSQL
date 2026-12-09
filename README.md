@@ -257,3 +257,19 @@ Student | Aspiring Data Scientist
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=100&section=footer" width="100%" alt="Decorative footer" />
 
 </div>
+
+## 🎥 Project Presentation Video
+
+<div align="center">
+
+  <h3>✨ Watch My Project Presentation ✨</h3>
+
+  <a href="https://drive.google.com/file/d/1z9IS7zCd8KlFeUIQiWIh-EAzN0X4PIIU/view?usp=sharing" target="_blank">
+    <img src="https://img.shields.io/badge/▶%20WATCH%20PRESENTATION-Click%20Here-8A2BE2?style=for-the-badge&logo=google-drive&logoColor=white" alt="Watch Presentation Video"/>
+  </a>
+
+  <br><br>
+
+  <p>🚀 Click the button above to watch my complete project presentation.</p>
+
+</div>
