@@ -1,0 +1,35 @@
+# **lab work 1.1**
+
+QUESTION :- 5 #
+
+
+
+CREATE TABLE students (
+
+        id INT AUTO_INCREMENT PRIMARY KEY,
+
+        name VARCHAR(100),
+
+        age INT,
+
+        class VARCHAR(50),
+
+        grade CHAR(1)
+
+    );
+
+
+
+
+
+INSERT INTO students (name, age, class, grade) VALUES
+
+    ('Alice', 15, '10A', 'A'),
+
+    ('Bob', 16, '10B', 'B'),
+
+    ('Charlie', 15, '10A', 'A'),
+
+    ('David', 17, '11C', 'C'),
+
+    ('Eve', 16, '10B', 'B');
