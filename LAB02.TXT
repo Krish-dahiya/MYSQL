@@ -1,0 +1,203 @@
+LAB WORK  :- 1.2
+
+QUESTION :- 1
+
+SHOW DATABASES;
+
+*CREATE A NEW DATABASE:-
+   
+ CODE:-
+
+         CREATE DATABASE companyDB;
+
+
+
+QUESTION :- 2
+
+
+
+CREATE TABLE employees (
+
+  emp_id INT PRIMARY KEY,
+
+   emp_name VARCHAR(50),
+
+department VARCHAR(50),
+
+    salary DECIMAL(10, 2)
+
+);
+
+
+INSERT INTO employees (emp_id, emp_name, department, salary) VALUES
+
+(1, 'Alice Smith', 'Sales', 60000.00),
+
+(2, 'Bob Johnson', 'IT', 55000.00),
+
+(3, 'Charlie Brown', 'HR', 45000.00),
+
+(4, 'Diana Prince', 'Sales', 75000.00),
+
+(5, 'Ethan Hunt', 'IT', 50000.00);
+
+
+
+QUESTION :- 3
+
+
+
+*Select all columns
+code:-
+
+    SELECT * FROM employees;
+
+
+
+*Select specific columns 
+code:
+
+      SELECT emp_name, salary FROM employees;
+
+
+*Retrieve employees with salary greater than 50,000
+ 
+code:-
+
+     SELECT * FROM employees WHERE salary > 50000.00;
+
+
+QUESTION :- 4
+
+*Insert a new employee record
+
+code:-
+
+       INSERT INTO employees (emp_id, emp_name, department, salary) VALUES (6, 'Fiona Glenanne', 'HR', 48000.00);
+
+
+*Update an employee's salary
+ 
+code:-
+
+  UPDATE employees SET salary = 65000.00 WHERE emp_id = 1;
+
+
+
+*Delete an employee record
+ 
+code:-
+
+       DELETE FROM employees WHERE emp_id = 3;
+
+
+
+QUESTION :- 5
+
+
+
+code:-
+
+     CREATE TABLE products (
+
+    product_id INT PRIMARY KEY,
+
+    product_name VARCHAR(50),
+
+    category VARCHAR(50),
+
+    price DECIMAL(10, 2),
+
+    stock_quantity INT
+
+);
+
+
+
+INSERT INTO products (product_id, product_name, category, price, stock_quantity) VALUES
+
+(1, 'Laptop', 'Electronics', 899.99, 50),
+
+(2, 'T-Shirt', 'Clothing', 19.99, 200),
+
+(3, 'Smartphone', 'Electronics', 450.00, 150),
+
+(4, 'Jeans', 'Clothing', 45.50, 75),
+
+(5, 'Headphones', 'Electronics', 75.00, 120);
+
+
+QUESTION :- 6
+
+*Select all records
+
+code :-
+
+     SELECT * FROM products;
+
+  
+
+ *Retrieve all products in the Electronics category
+ 
+code:-
+
+      SELECT * FROM products WHERE category = 'Electronics';
+
+
+ *Find products with a price less than 100
+ 
+code :-
+
+    SELECT * FROM products WHERE price < 100;
+
+QUESTION :- 7
+
+*Update prices
+
+code:-
+
+      UPDATE products
+
+SET price = price * 1.10
+
+WHERE category = 'Clothing';
+
+
+
+*Update stock quantity
+ 
+code :
+
+     UPDATE products
+
+SET stock_quantity = 60
+
+WHERE product_id = 1;
+
+
+QUESTION :- 8
+
+DELETE FROM products
+
+WHERE product_id = 1;
+
+
+DELETE FROM products
+
+WHERE stock_quantity = 0;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
