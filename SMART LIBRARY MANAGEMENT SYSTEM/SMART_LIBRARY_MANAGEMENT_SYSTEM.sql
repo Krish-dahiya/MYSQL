@@ -65,7 +65,7 @@ INSERT INTO Transactions VALUES
 
 -- #inserting data into authors,books and members:-
 
-(-- 3. CRUD OPERATIONS)
+-- 3. CRUD OPERATIONS
 
 INSERT INTO Authors VALUES (7,'Meera Joshi','meera@gmail.com');
 INSERT INTO Books VALUES (109,'SQL Made Easy',7,'Technology','ISBN1009','2024-01-10',475,4);
