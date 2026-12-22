@@ -13,6 +13,7 @@ CREATE TABLE Books (
   book_id INT PRIMARY KEY, title VARCHAR(150) NOT NULL,
   author_id INT, category VARCHAR(50), isbn VARCHAR(20),
   published_date DATE, price DECIMAL(10,2), available_copies INT,
+	FOREIGN KEY (author_id) REFERENCES Authors(author_id)
 );
 CREATE TABLE Members (
   member_id INT PRIMARY KEY, name VARCHAR(100) NOT NULL,
@@ -20,7 +21,9 @@ CREATE TABLE Members (
 );
 CREATE TABLE Transactions (
   transaction_id INT PRIMARY KEY, member_id INT, book_id INT,
-  borrow_date DATE NOT NULL, return_date DATE, fine_amount DECIMAL(10,2) DEFAULT 0
+  borrow_date DATE NOT NULL, return_date DATE, fine_amount DECIMAL(10,2) DEFAULT 0,
+	FOREIGN KEY (member_id) REFERENCES Members(member_id),
+FOREIGN KEY (book_id) REFERENCES Books(book_id)
  );
 
 -- 2. INSERT SAMPLE DATA:-
@@ -28,7 +31,7 @@ INSERT INTO Authors VALUES
 (1,'R K Sharma','rk@gmail.com'),
 (2,'Anita Verma','anita@gmail.com'),
 (3,'James Clear','james@gmail.com'),
-(4,'Robert Martin','robert@gmail.com),
+(4,'Robert Martin','robert@gmail.com'),
 (5,'A P J Abdul Kalam','apj@gmail.com'),
 (6,'  Chetan Bhagat  ','chetanbhagat@gmail.com');
 
